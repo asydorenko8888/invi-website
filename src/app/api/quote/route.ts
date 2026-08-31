@@ -94,7 +94,7 @@ export async function POST(request: Request) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: "IHVI LLC <onboarding@resend.dev>",
+        from: "IHVI LLC <quotes@ihvillc.com>",
         to: [quoteToEmail],
         subject: "IHVI Quote Request",
         text: textBody,
