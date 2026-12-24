@@ -1,0 +1,22 @@
+# IHVI LLC
+
+> IHVI LLC is a flatbed freight transportation company founded in 2023, based in Flagler Beach, Florida. Reliability in Every Mile.
+
+## Pages
+
+- [Home](https://ihvitruck.com/)
+- [About](https://ihvitruck.com/about)
+- [Services](https://ihvitruck.com/services)
+- [Fleet](https://ihvitruck.com/fleet)
+- [Contact](https://ihvitruck.com/contact)
+
+## Contact
+
+- Phone: +1 (786) 299-7727
+- Email: ihvillc@gmail.com
+- Address: 712 S. Oceanshore Blvd., Flagler Beach, FL 32136
+- USDOT: 4520317
+
+## Sitemap
+
+- [Sitemap](https://ihvitruck.com/sitemap.xml)
