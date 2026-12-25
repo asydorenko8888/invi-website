@@ -47,7 +47,14 @@ export function Footer() {
 
         <div className="site-footer__bottom">
           <p>
-            © 2026 {company.name}. All rights reserved.
+            © 2026 {company.name}. All rights reserved. Website by{" "}
+            <a
+              href="https://professorwebstudio.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Professor Web Studio
+            </a>
           </p>
           <div className="site-footer__legal">
             <Link href="/privacy-policy">Privacy Policy</Link>
