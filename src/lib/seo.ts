@@ -86,4 +86,3 @@ export function localBusinessJsonLd() {
     additionalType: "https://schema.org/TruckTransportation",
   };
 }
-verification: { google: verification: { google: 
