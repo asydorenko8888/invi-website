@@ -20,6 +20,7 @@ export function createMetadata({
   return {
     title: fullTitle,
     description,
+    verification: { google: "KJ8mXjoexJEYMtbd-hZ9_vbLNgLV-8RuVwVOGFR0DG4" },
     metadataBase: new URL(company.siteUrl),
     alternates: {
       canonical: url,
@@ -85,3 +86,4 @@ export function localBusinessJsonLd() {
     additionalType: "https://schema.org/TruckTransportation",
   };
 }
+verification: { google: verification: { google: 
