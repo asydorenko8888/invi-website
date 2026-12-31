@@ -19,7 +19,7 @@ export const company = {
     country: "US",
   },
   addressLine: "712 S. Oceanshore Blvd., Flagler Beach, FL 32136",
-  siteUrl: "https://ihvitruck.com",
+  siteUrl: "https://www.ihvillc.com",
   currentFleet: {
     trucks: 1,
     trailers: "Flatbed trailer",
